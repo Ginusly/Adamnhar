@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adam Nhar | Web Developer & Android expert</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        crossorigin="anonymous">
+</head>
+
+<body class="dark">
+    <!-- Preloader -->
+    <div id="loader" class="loader">
+        <div class="loader-content">
+            <div class="loader-bar-container">
+                <div class="loader-bar"></div>
+            </div>
+            <div class="loader-text">INITIALIZING SYSTEMS</div>
+        </div>
+    </div>
+
+    <!-- Notification Container -->
+    <div id="notification-container" class="notification-container"></div>
+
+    <div class="noise"></div>
+    <div class="liquid-bg">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+    <header class="main-header">
+        <div class="header-logo" data-i18n="logo_text">© Adam Nhar</div>
+        <nav class="top-nav">
+            <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li class="custom-lang-selector">
+                    <button class="lang-current">
+                        <span class="lang-label">EN</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="lang-dropdown">
+                        <div class="lang-option" data-lang="en">English</div>
+                        <div class="lang-option" data-lang="ar">العربية</div>
+                        <div class="lang-option" data-lang="fr">Français</div>
+                        <div class="lang-option" data-lang="es">Español</div>
+                        <div class="lang-option" data-lang="de">Deutsch</div>
+                        <div class="lang-option" data-lang="ja">日本語</div>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+        <button class="mobile-menu-toggle" aria-label="Toggle Menu" data-i18n="menu_toggle_aria">
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <div class="mobile-menu-overlay">
+        <nav class="mobile-nav">
+            <ul>
+                <li><a href="#hero" data-i18n="nav_home">Home</a></li>
+                <li><a href="#services" data-i18n="nav_services">Services</a></li>
+                <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <main>
+        <section id="hero" class="hero">
+
+            <div class="hero-main-content">
+                <div class="hero-image-container">
+                    <h1 class="hero-name" data-i18n="hero_name">Adam Nhar</h1>
+                    <div class="hero-role">
+                        <span data-i18n="hero_role_android">// Android Developer</span>
+                        <span data-i18n="hero_role_web">Web Developer</span>
+                    </div>
+                </div>
+                <div class="scroll-indicator">
+                    <span class="scroll-text" data-i18n="scroll_explore">Scroll to explore</span>
+                    <div class="scroll-line"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="intro" class="intro section">
+            <div class="container-narrow">
+                <p class="section-label" data-i18n="intro_label">// Intro</p>
+                <h2 class="intro-text" data-i18n="intro_main">
+                    I'm a versatile <span class="highlight">developer</span> who partners with <span
+                        class="highlight">clients</span> to turn ideas into <span class="highlight">real
+                        products.</span> I focus on clear code, sharp decisions, and fast execution.
+                </h2>
+                <p class="intro-subtext" data-i18n="intro_sub">Bringing your vision to life quickly and
+                    efficiently—whether it's Android apps,
+                    websites, or complex systems—I've got it covered, delivering smooth and effective solutions from
+                    start to finish.</p>
+            </div>
+        </section>
+
+        <section id="stats" class="stats section-narrow">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="5">0</span>
+                        <span class="stat-label" data-i18n="stat_exp">Years Experience</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="50">0</span>
+                        <span class="stat-label" data-i18n="stat_projects">Projects Completed</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="30">0</span>
+                        <span class="stat-label" data-i18n="stat_clients">Happy Clients</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="services section">
+            <!-- Existing Services Content -->
+            <div class="container">
+                <p class="section-label" data-i18n="services_label">// Expert Services</p>
+                <h2 class="services-title" data-i18n="services_title">Specialized Development</h2>
+
+                <div class="services-grid">
+                    <div class="service-card">
+                        <span class="card-number">01</span>
+                        <h3 class="card-title" data-i18n="service_1_title">Android Native</h3>
+                        <p class="card-desc" data-i18n="service_1_desc">High-performance applications built with Kotlin
+                            and Java for the ultimate
+                            user experience.</p>
+                    </div>
+                    <div class="service-card">
+                        <span class="card-number">02</span>
+                        <h3 class="card-title" data-i18n="service_2_title">Web Ecosystem</h3>
+                        <p class="card-desc" data-i18n="service_2_desc">Modern, SEO-optimized web applications utilizing
+                            React, Next.js, and
+                            advanced performance techniques.</p>
+                    </div>
+                    <div class="service-card">
+                        <span class="card-number">03</span>
+                        <h3 class="card-title" data-i18n="service_3_title">Backend & Cloud</h3>
+                        <p class="card-desc" data-i18n="service_3_desc">Scalable server architecture, robust APIs, and
+                            seamless integration with
+                            Firebase or AWS cloud services.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="skills" class="skills section">
+            <div class="container">
+                <p class="section-label" data-i18n="skills_label">// Toolbox</p>
+                <div class="skills-grid">
+                    <div class="skill-item" data-magnet><i class="fab fa-android"></i><span>Android</span></div>
+                    <div class="skill-item" data-magnet><i class="fab fa-react"></i><span>React</span></div>
+                    <div class="skill-item" data-magnet><i class="fab fa-js"></i><span>JavaScript</span></div>
+                    <div class="skill-item" data-magnet><i class="fab fa-html5"></i><span>HTML5</span></div>
+                    <div class="skill-item" data-magnet><i class="fab fa-css3-alt"></i><span>CSS3</span></div>
+                    <div class="skill-item" data-magnet><i class="fab fa-node-js"></i><span>Node.js</span></div>
+                    <div class="skill-item" data-magnet><i class="fas fa-database"></i><span>Firebase</span></div>
+                    <div class="skill-item" data-magnet><i class="fab fa-python"></i><span>Python</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact section">
+            <div class="container-narrow">
+                <p class="section-label" data-i18n="contact_label">// Contact</p>
+                <h2 class="contact-cta" data-i18n="contact_cta">Got a project? <br>Let's talk.</h2>
+
+                <form id="contact-form" class="premium-form">
+                    <div class="form-group">
+                        <input type="text" id="name" required placeholder="Name" data-i18n="form_name">
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" required placeholder="Email" data-i18n="form_email">
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" required placeholder="Your Message"
+                            data-i18n="form_msg"></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">
+                        <span data-i18n="form_send">Send Message</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </form>
+
+                <div class="contact-methods">
+                    <a href="mailto:adamnhar2011@gmail.com" class="contact-link">adamnhar2011@gmail.com</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p data-i18n="footer_text">© 2026 Adam Nhar. Designed for the Future.</p>
+    </footer>
+
+    <div id="custom-context-menu" class="context-menu">
+        <div class="context-menu-item" data-action="home" data-i18n="nav_home">Home</div>
+        <div class="context-menu-item" data-action="services" data-i18n="nav_services">Services</div>
+        <div class="context-menu-item" data-action="contact" data-i18n="nav_contact">Contact</div>
+        <div class="context-menu-divider"></div>
+        <div class="context-menu-item" data-action="copy-email">
+            <i class="far fa-copy"></i> <span data-i18n="copy_email">Copy Email</span>
+        </div>
+    </div>
+
+    <!-- GSAP & Motion Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
